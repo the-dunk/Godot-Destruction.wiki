@@ -28,7 +28,7 @@
 <ul> 
 <li> <h4><a href="https://github.com/the-dunk/Godot-Destruction/wiki/Continuous-Destruction"> Overview</a> </h4>
 <ul>
-<li> <h4><a href="https://github.com/the-dunk/Godot-Destruction/wiki/Continuous-Destruction-Slice">Line</a> </h4></li>
+<li> <h4><a href="https://github.com/the-dunk/Godot-Destruction/wiki/Continuous-Destruction-Line">Line</a> </h4></li>
 <li> <h4> <a href="https://github.com/the-dunk/Godot-Destruction/wiki/Continuous-Destruction-Hole">Hole</a> </h4></li>
 <li> <h4> <a href="https://github.com/the-dunk/Godot-Destruction/wiki/Continuous-Destruction-Chunk">Chunk</a> </h4></li>
 </ul> </li>
