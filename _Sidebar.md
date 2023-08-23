@@ -2,7 +2,7 @@
 * [Home][home]
 
 <details>
-<summary><b> Basic Destruction </b></summary>
+<summary><h3> Basic Destruction </h3></summary>
 <ul> 
 <li> <a href="https://github.com/the-dunk/Godot-Destruction/wiki/Basic-Destruction">Overview</a> 
 <ul>
