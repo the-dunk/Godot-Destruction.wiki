@@ -1,3 +1,4 @@
+# Table of Contents
 <details>
 <summary><h3> Basic Destruction </h3></summary>
 <ul> 
