@@ -2,10 +2,10 @@
 <details>
 <summary><h3> Basic Destruction </h3></summary>
 <ul> 
-<li> <a href="https://github.com/the-dunk/Godot-Destruction/wiki/Basic-Destruction">Overview</a> 
+<li> <h4><a href="https://github.com/the-dunk/Godot-Destruction/wiki/Basic-Destruction"> Overview</a> </h4>
 <ul>
-<li> <a href="https://github.com/the-dunk/Godot-Destruction/wiki/Basic-Destruction-Slice">Slice</a> </li>
-<li> <a href="https://github.com/the-dunk/Godot-Destruction/wiki/Basic-Destruction-Hole">Hole</a> </li>
+<li> <h4><a href="https://github.com/the-dunk/Godot-Destruction/wiki/Basic-Destruction-Slice">Slice</a> </h4></li>
+<li> <h4> <a href="https://github.com/the-dunk/Godot-Destruction/wiki/Basic-Destruction-Hole">Hole</a> </h4></li>
 </ul> </li>
 
 </ul>
